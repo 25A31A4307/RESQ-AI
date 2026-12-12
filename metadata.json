@@ -1,0 +1,6 @@
+{
+  "name": "RESQ AI",
+  "description": "Intelligent Offline Emergency Response & Rescue Coordination Platform with Gemini AI triage, mesh relay simulation, SMS gateway, and hospital coordination.",
+  "requestFramePermissions": ["geolocation", "microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
